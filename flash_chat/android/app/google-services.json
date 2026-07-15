@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "695460995973",
+    "project_id": "flash-chat-aa3d1",
+    "storage_bucket": "flash-chat-aa3d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695460995973:android:fb5cc09349606315a85aec",
+        "android_client_info": {
+          "package_name": "com.example.flash_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIk6TAF0YIbvjRZ9I1_cIOCLDIBFyD4C4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
